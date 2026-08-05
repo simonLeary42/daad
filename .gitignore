@@ -2,3 +2,5 @@
 venv
 *.pyc
 .env.json
+build
+*.egg-info
