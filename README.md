@@ -26,9 +26,8 @@ some command here | discord-ansi-adapter
 <details><summary>To use the primitive message sending helper script:</summary>
 
 ```sh
-# setup a discord bot
-export DISCORD_BOT_TOKEN='...'
-export DISCORD_CHANNEL_ID='...'
+# setup a discord webhook
+export DISCORD_WEBHOOK_URL='...'
 some command here | discord-message
 ```
 
@@ -36,14 +35,8 @@ some command here | discord-message
 
 ## Installation
 
-using [uv](https://github.com/astral-sh/uv):
-
-```shell
-uv tool install git+https://github.com/simonLeary42/daad
-```
-
-using `pip`:
-
 ```shell
 pip install git+https://github.com/simonLeary42/daad
 ```
+
+`daad` has zero dependencies.

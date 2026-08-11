@@ -4,9 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = [
-    "discord-py>=2.7.1",
-]
+dependencies = []
 
 [project.scripts]
 discord-ansi-adapter = "daad.discord_ansi_adapter:main"
@@ -14,3 +12,6 @@ discord-message = "daad.discord_message:main"
 
 [tool.black]
 line-length = 100
+
+[tool.uv]
+package = true
