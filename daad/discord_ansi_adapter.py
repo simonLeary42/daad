@@ -305,7 +305,10 @@ def _process_sequence(sequence_numbers: list[int]) -> list[int]:
 def main():
     chunks = re.split(ANSI_ESCAPE_8BIT, sys.stdin.read())
     for chunk in chunks:
-        if (not re.match(ANSI_ESCAPE_8BIT, chunk)) or chunk == "\x1b[m":
+        if chunk == "\x1b[m":
+            print("\x1b[0m", end="")
+            continue
+        if not re.match(ANSI_ESCAPE_8BIT, chunk):
             print(chunk, end="")
             continue
         try:

@@ -1,0 +1,8 @@
+[33mcommit f8951c9dc7[m[33m ([m[1;36mHEAD -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m)[m
+Author: Dáin <Dáin@mume.org>
+Date:   Mon Apr 6 21:50:08 2026 +0000
+
+    /misc foreach: show progress
+
+ ainu/foreach.mud | 15 [32m++++++++++[m[31m-----[m
+ 1 file changed, 10 insertions(+), 5 deletions(-)
