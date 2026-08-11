@@ -19,11 +19,13 @@ git diff --color=always | discord-ansi-adapter | discord-message
 
 ## Usage
 
+To adapt the ANSI escape sequences:
+
 ```sh
 some command here | discord-ansi-adapter
 ```
 
-<details><summary>To use the primitive message sending helper script:</summary>
+To break up stanard input into messages that are <2000 characters long and HTTP POST to a Discord webhook URL:
 
 ```sh
 # setup a discord webhook
