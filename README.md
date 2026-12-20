@@ -38,7 +38,9 @@ some command here | discord-message
 ## Installation
 
 ```shell
-pip install git+https://github.com/simonLeary42/daad
+uv tool install 'git+https://github.com/simonLeary42/daad'
+# or...
+pip install 'git+https://github.com/simonLeary42/daad'
 ```
 
 `daad` has zero dependencies.
